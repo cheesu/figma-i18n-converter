@@ -1,0 +1,21 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+code.js
+
+# Auto-generated lang type files
+src/lang-types.ts
+src/lang-types.js
+
+# Translation data (company asset - see lang/*.example.json for format reference)
+lang/*.json
+!lang/*.example.json
+
+# Local dev settings
+.claude/settings.local.json
+
+# OS
+.DS_Store
+*.log

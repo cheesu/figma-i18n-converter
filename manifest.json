@@ -1,0 +1,11 @@
+{
+  "name": "Multilingual Text Converter",
+  "id": "multilingual-text-converter",
+  "api": "1.0.0",
+  "main": "code.js",
+  "ui": "ui.html",
+  "capabilities": [],
+  "enableProposedApi": false,
+  "editorType": ["figma"],
+  "permissions": ["currentuser"]
+}
